@@ -1,0 +1,10 @@
+let StudentName ="negasi";
+let age= 23;
+let university="AASTU" ;
+let department ="ECE";
+let cgpa= 3.61;
+console.log(StudentName);
+console.log(age);
+console.log(university);
+console.log(department);
+console.log(cgpa);
